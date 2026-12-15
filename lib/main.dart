@@ -12,10 +12,10 @@ class RecipeExplorerApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'TasteTrail',
+      title: 'k xa kta ho',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 205, 4, 4)),
         useMaterial3: true,
       ),
       home: const MainScreen(),
